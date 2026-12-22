@@ -1,0 +1,275 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "3022697779",
+    "conversation_id": "2123133340647837795",
+    "created_at": "2026-11-19T09:44:39.000Z",
+    "display_text_range": [
+      29,
+      74
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-19T10:44:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2123351740787700095"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 12,
+          "id": "1410931541098835972",
+          "start": 0,
+          "username": "DionysianSo"
+        },
+        {
+          "end": 28,
+          "id": "2868545388",
+          "start": 13,
+          "username": "kitagami_saigo"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2123351740787700095",
+    "in_reply_to_user_id": "1410931541098835972",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2123349235064275033",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@DionysianSo @kitagami_saigo 我说的是长期必然，他说的是小概率偶然，概率小到可以忽略，我都懒得回他，你还在这跳出来附和。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3022697779",
+        "conversation_id": "2123133340647837795",
+        "created_at": "2026-11-19T09:44:39.000Z",
+        "display_text_range": [
+          29,
+          74
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T10:44:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123351740787700095"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 12,
+              "id": "1410931541098835972",
+              "start": 0,
+              "username": "DionysianSo"
+            },
+            {
+              "end": 28,
+              "id": "2868545388",
+              "start": 13,
+              "username": "kitagami_saigo"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123351740787700095",
+        "in_reply_to_user_id": "1410931541098835972",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123349235064275033",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@DionysianSo @kitagami_saigo 我说的是长期必然，他说的是小概率偶然，概率小到可以忽略，我都懒得回他，你还在这跳出来附和。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "1410931541098835972",
+        "conversation_id": "2123133340647837795",
+        "created_at": "2026-11-19T09:34:42.000Z",
+        "display_text_range": [
+          27,
+          45
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-19T10:34:42.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2123349235064275033"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "2868545388",
+              "start": 0,
+              "username": "kitagami_saigo"
+            },
+            {
+              "end": 26,
+              "id": "3022697779",
+              "start": 16,
+              "username": "RXdruglab"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2123349235064275033",
+        "in_reply_to_user_id": "2868545388",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 4,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2123337158111195164",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@kitagami_saigo @RXdruglab 我发现这个什么实验室天天都在胡说八道"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2015-02-16T15:27:54.000Z",
+        "description": "本不一定什么时候就没，请添加下方网址的telegram频道以获得持续更新。\n以禁毒、法律教育及损害减少（harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/XDrugLab",
+                "end": 23,
+                "expanded_url": "https://t.me/XDrugLab",
+                "start": 0,
+                "url": "https://t.co/71vzzaWcgZ"
+              }
+            ]
+          }
+        },
+        "id": "3022697779",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123351740787700095",
+        "name": "药物实验室",
+        "pinned_tweet_id": "1917542345039569145",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3022697779/1730924898",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1854259369203879954/nxgmCDHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21980,
+          "following_count": 15,
+          "like_count": 31,
+          "listed_count": 27,
+          "media_count": 69,
+          "tweet_count": 2066
+        },
+        "url": "https://t.co/71vzzaWcgZ",
+        "username": "RXdruglab",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2021-07-02T12:01:23.000Z",
+        "description": "",
+        "id": "1410931541098835972",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123351593806622825",
+        "name": "夹哭过直男（备孕中）",
+        "pinned_tweet_id": "2047354156814631357",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1410931541098835972/1788761175",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2096835972138983426/9skXpZ-S_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 2131,
+          "following_count": 2646,
+          "like_count": 4192,
+          "listed_count": 4,
+          "media_count": 0,
+          "tweet_count": 3220
+        },
+        "url": "",
+        "username": "DionysianSo",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2014-10-21T06:37:40.000Z",
+        "description": "键政/喷子/涩图收集者/乐子人/期待有生之年能蹲来一个纯度足够铁拳的准既得利益阶级",
+        "id": "2868545388",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2123347301460844704",
+        "name": "稀神探女（嘴欠癌晚期淡推保平安）🐶🍐🍎🗜️🥜🍀🐜🇨🇳🦅🦇🔥👃🍪🕷️",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2868545388/1648728239",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1518874716777627648/f7VWEu38_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 458,
+          "following_count": 1759,
+          "like_count": 18808,
+          "listed_count": 6,
+          "media_count": 171,
+          "tweet_count": 8421
+        },
+        "url": "",
+        "username": "kitagami_saigo",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

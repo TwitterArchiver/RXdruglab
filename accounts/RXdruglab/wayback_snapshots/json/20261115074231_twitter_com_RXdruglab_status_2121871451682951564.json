@@ -1,0 +1,342 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "3022697779",
+    "conversation_id": "2121793189820432753",
+    "created_at": "2026-11-15T07:42:31.000Z",
+    "display_text_range": [
+      12,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-15T08:42:31.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2121871451682951564"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "1013526829",
+          "start": 0,
+          "username": "TGbabycost"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2121871451682951564",
+    "in_reply_to_user_id": "1013526829",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2121793189820432753",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@TGbabycost 都不是，公子好像没有认罪认罚，罗某看着意思是香港人，蒲某是之前广州跳一跳的那个女的。"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 14028,
+        "height": 838,
+        "media_key": "13_2121793137412628480",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121793137412628480/img/ckWldZWra-nAthSv.jpg",
+        "public_metrics": {
+          "view_count": 671
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121793137412628480/vid/avc1/320x372/9GO5UCMYTyfsm77z.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121793137412628480/vid/avc1/480x558/_24Hu6JKfxIw3On6.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121793137412628480/vid/avc1/720x838/TLuIi4DrbZ55S-2E.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121793137412628480/pl/y9h4g7pkKu_VPegu.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      },
+      {
+        "duration_ms": 34783,
+        "height": 1280,
+        "media_key": "13_2121793156765089792",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2121793156765089792/img/QmW__N5vBzcbEVXD.jpg",
+        "public_metrics": {
+          "view_count": 148
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121793156765089792/vid/avc1/320x568/1_zObAuX993gK9q8.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121793156765089792/vid/avc1/480x852/NCqiKkxUiF5x55RP.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2121793156765089792/vid/avc1/720x1280/0VrwuvqIzLH7PY7m.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2121793156765089792/pl/r_gArblUeWS9Cwh1.m3u8"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3022697779",
+        "conversation_id": "2121793189820432753",
+        "created_at": "2026-11-15T07:42:31.000Z",
+        "display_text_range": [
+          12,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T08:42:31.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2121871451682951564"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "1013526829",
+              "start": 0,
+              "username": "TGbabycost"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121871451682951564",
+        "in_reply_to_user_id": "1013526829",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121793189820432753",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@TGbabycost 都不是，公子好像没有认罪认罚，罗某看着意思是香港人，蒲某是之前广州跳一跳的那个女的。"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2121793137412628480",
+            "13_2121793156765089792"
+          ]
+        },
+        "author_id": "1013526829",
+        "conversation_id": "2121793189820432753",
+        "created_at": "2026-11-15T02:31:32.000Z",
+        "display_text_range": [
+          0,
+          96
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-15T03:31:32.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2121793189820432753"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/LSpxZf8dIV",
+              "end": 120,
+              "expanded_url": "https://x.com/TGbabycost/status/2121793189820432753/video/1",
+              "media_key": "13_2121793137412628480",
+              "start": 97,
+              "url": "https://t.co/LSpxZf8dIV"
+            },
+            {
+              "display_url": "pic.x.com/LSpxZf8dIV",
+              "end": 120,
+              "expanded_url": "https://x.com/TGbabycost/status/2121793189820432753/video/2",
+              "media_key": "13_2121793156765089792",
+              "start": 97,
+              "url": "https://t.co/LSpxZf8dIV"
+            },
+            {
+              "display_url": "x.com/yuda5_8964/sta…",
+              "end": 144,
+              "expanded_url": "https://twitter.com/yuda5_8964/status/2121526610461676006",
+              "start": 121,
+              "url": "https://t.co/Jqb6ImE8zJ"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2121793189820432753",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2121793137412628480"
+          },
+          {
+            "media_key": "13_2121793156765089792"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 4,
+          "impression_count": 1598,
+          "like_count": 10,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2121526610461676006",
+            "type": "quoted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "公子到底是于某还是罗某还是蒲某，有一种解谜游戏只差临门一脚的冲动了。\n\n我一直以为，以毒贩这种高智商的犯罪，是不会用自己的实名账号进行违法犯罪的。\n\n现在我相信，我始终高看中国od这个圈子了。 https://t.co/LSpxZf8dIV https://t.co/Jqb6ImE8zJ"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2015-02-16T15:27:54.000Z",
+        "description": "本不一定什么时候就没，请添加下方网址的telegram频道以获得持续更新。\n以禁毒、法律教育及损害减少（harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/XDrugLab",
+                "end": 23,
+                "expanded_url": "https://t.me/XDrugLab",
+                "start": 0,
+                "url": "https://t.co/71vzzaWcgZ"
+              }
+            ]
+          }
+        },
+        "id": "3022697779",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2121871451682951564",
+        "name": "药物实验室",
+        "pinned_tweet_id": "1917542345039569145",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3022697779/1730924898",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1854259369203879954/nxgmCDHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21937,
+          "following_count": 15,
+          "like_count": 31,
+          "listed_count": 27,
+          "media_count": 68,
+          "tweet_count": 2058
+        },
+        "url": "https://t.co/71vzzaWcgZ",
+        "username": "RXdruglab",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2012-12-15T16:26:30.000Z",
+        "description": "兴趣使然的老鼠",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/babycost",
+                "end": 23,
+                "expanded_url": "http://t.me/babycost",
+                "start": 0,
+                "url": "https://t.co/7SzUBiJ5EI"
+              }
+            ]
+          }
+        },
+        "id": "1013526829",
+        "is_identity_verified": true,
+        "location": "难民营",
+        "most_recent_tweet_id": "2121819736929382818",
+        "name": "callum",
+        "pinned_tweet_id": "2120730038760865912",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1013526829/1790689310",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2120641217847259136/OwsjmCnQ_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 3811,
+          "following_count": 159,
+          "like_count": 216,
+          "listed_count": 3,
+          "media_count": 492,
+          "tweet_count": 42544
+        },
+        "url": "https://t.co/7SzUBiJ5EI",
+        "username": "TGbabycost",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

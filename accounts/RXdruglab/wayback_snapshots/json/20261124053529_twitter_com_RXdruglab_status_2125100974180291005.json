@@ -1,0 +1,234 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "3022697779",
+    "conversation_id": "2125035420622725587",
+    "created_at": "2026-11-24T05:35:29.000Z",
+    "display_text_range": [
+      12,
+      18
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-24T06:35:29.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2125100974180291005"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 11,
+          "id": "2075640347020107776",
+          "start": 0,
+          "username": "quinny0t7p"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2125100974180291005",
+    "in_reply_to_user_id": "2075640347020107776",
+    "lang": "zh",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "referenced_tweets": [
+      {
+        "id": "2125061075326640207",
+        "type": "replied_to"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "@quinny0t7p 没有成瘾呗。"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3022697779",
+        "conversation_id": "2125035420622725587",
+        "created_at": "2026-11-24T05:35:29.000Z",
+        "display_text_range": [
+          12,
+          18
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T06:35:29.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125100974180291005"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 11,
+              "id": "2075640347020107776",
+              "start": 0,
+              "username": "quinny0t7p"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125100974180291005",
+        "in_reply_to_user_id": "2075640347020107776",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125061075326640207",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@quinny0t7p 没有成瘾呗。"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2075640347020107776",
+        "conversation_id": "2125035420622725587",
+        "created_at": "2026-11-24T02:56:56.000Z",
+        "display_text_range": [
+          11,
+          38
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-24T03:56:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2125061075326640207"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 10,
+              "id": "3022697779",
+              "start": 0,
+              "username": "RXdruglab"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2125061075326640207",
+        "in_reply_to_user_id": "3022697779",
+        "lang": "zh",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 32,
+          "like_count": 1,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 0
+        },
+        "referenced_tweets": [
+          {
+            "id": "2125035420622725587",
+            "type": "replied_to"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "@RXdruglab 那欧美的popular kids玩派对娱乐药物怎么讲🤔"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2015-02-16T15:27:54.000Z",
+        "description": "本不一定什么时候就没，请添加下方网址的telegram频道以获得持续更新。\n以禁毒、法律教育及损害减少（harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/XDrugLab",
+                "end": 23,
+                "expanded_url": "https://t.me/XDrugLab",
+                "start": 0,
+                "url": "https://t.co/71vzzaWcgZ"
+              }
+            ]
+          }
+        },
+        "id": "3022697779",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2125100974180291005",
+        "name": "药物实验室",
+        "pinned_tweet_id": "1917542345039569145",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3022697779/1730924898",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1854259369203879954/nxgmCDHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22032,
+          "following_count": 15,
+          "like_count": 31,
+          "listed_count": 28,
+          "media_count": 69,
+          "tweet_count": 2075
+        },
+        "url": "https://t.co/71vzzaWcgZ",
+        "username": "RXdruglab",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-07-10T17:57:36.000Z",
+        "description": "门188 先过线上 过门可验 谢谢各位大佬\n视频定制70u每个（防拍价）\nrc / 药理💊 / 化工 / 某9理工女 / 大三 / 陪聊 / 线上陪读 / 考试辅导 / tripsitter",
+        "id": "2075640347020107776",
+        "is_identity_verified": false,
+        "location": "距离你18km",
+        "most_recent_tweet_id": "2125100308569506155",
+        "name": "cici",
+        "pinned_tweet_id": "2114186481871028435",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2075640347020107776/1793075780",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2085017977637011456/6ASdkCN0_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 135,
+          "following_count": 491,
+          "like_count": 1388,
+          "listed_count": 0,
+          "media_count": 23,
+          "tweet_count": 899
+        },
+        "url": "",
+        "username": "quinny0t7p",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

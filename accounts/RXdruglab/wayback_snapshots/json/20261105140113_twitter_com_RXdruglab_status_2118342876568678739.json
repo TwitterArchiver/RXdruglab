@@ -1,0 +1,327 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "13_2118254302129205248"
+      ],
+      "media_source_tweet_id": [
+        "2118254495990006118"
+      ]
+    },
+    "author_id": "3022697779",
+    "conversation_id": "2118342876568678739",
+    "created_at": "2026-11-05T14:01:13.000Z",
+    "display_text_range": [
+      0,
+      54
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-05T15:01:13.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2118342876568678739"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "1699445300950093824",
+          "start": 3,
+          "username": "linlin444444"
+        }
+      ],
+      "urls": [
+        {
+          "display_url": "pic.x.com/vrRXd02uw7",
+          "end": 54,
+          "expanded_url": "https://x.com/linlin444444/status/2118254495990006118/video/1",
+          "media_key": "13_2118254302129205248",
+          "start": 31,
+          "url": "https://t.co/vrRXd02uw7"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2118342876568678739",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "13_2118254302129205248"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 1,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2118254495990006118",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @linlin444444: 精神科偷拍这个抽烟的傻逼 https://t.co/vrRXd02uw7"
+  },
+  "includes": {
+    "media": [
+      {
+        "duration_ms": 21831,
+        "height": 1280,
+        "media_key": "13_2118254302129205248",
+        "preview_image_url": "https://pbs.twimg.com/amplify_video_thumb/2118254302129205248/img/dteo4i-7epfvhz0Q.jpg",
+        "public_metrics": {
+          "view_count": 6352
+        },
+        "type": "video",
+        "variants": [
+          {
+            "bit_rate": 632000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118254302129205248/vid/avc1/320x568/NmC2I9_i1wkkWHP_.mp4"
+          },
+          {
+            "bit_rate": 950000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118254302129205248/vid/avc1/480x852/Fb75RwnKW1YIF_EK.mp4"
+          },
+          {
+            "bit_rate": 2176000,
+            "content_type": "video/mp4",
+            "url": "https://video.twimg.com/amplify_video/2118254302129205248/vid/avc1/720x1280/RUTNWu9zw8X7hJU3.mp4"
+          },
+          {
+            "content_type": "application/x-mpegURL",
+            "url": "https://video.twimg.com/amplify_video/2118254302129205248/pl/1DxY1-r2xUgjlK2n.m3u8?v=cfc"
+          }
+        ],
+        "width": 720
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118254302129205248"
+          ],
+          "media_source_tweet_id": [
+            "2118254495990006118"
+          ]
+        },
+        "author_id": "3022697779",
+        "conversation_id": "2118342876568678739",
+        "created_at": "2026-11-05T14:01:13.000Z",
+        "display_text_range": [
+          0,
+          54
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T15:01:13.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2118342876568678739"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "1699445300950093824",
+              "start": 3,
+              "username": "linlin444444"
+            }
+          ],
+          "urls": [
+            {
+              "display_url": "pic.x.com/vrRXd02uw7",
+              "end": 54,
+              "expanded_url": "https://x.com/linlin444444/status/2118254495990006118/video/1",
+              "media_key": "13_2118254302129205248",
+              "start": 31,
+              "url": "https://t.co/vrRXd02uw7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118342876568678739",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118254302129205248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 1,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2118254495990006118",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @linlin444444: 精神科偷拍这个抽烟的傻逼 https://t.co/vrRXd02uw7"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "13_2118254302129205248"
+          ]
+        },
+        "author_id": "1699445300950093824",
+        "conversation_id": "2118254495990006118",
+        "created_at": "2026-11-05T08:10:01.000Z",
+        "display_text_range": [
+          0,
+          12
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-05T09:10:01.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2118254495990006118"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/vrRXd02uw7",
+              "end": 36,
+              "expanded_url": "https://x.com/linlin444444/status/2118254495990006118/video/1",
+              "media_key": "13_2118254302129205248",
+              "start": 13,
+              "url": "https://t.co/vrRXd02uw7"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2118254495990006118",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "13_2118254302129205248"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 17,
+          "impression_count": 12166,
+          "like_count": 90,
+          "quote_count": 0,
+          "reply_count": 26,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "精神科偷拍这个抽烟的傻逼 https://t.co/vrRXd02uw7"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2015-02-16T15:27:54.000Z",
+        "description": "本不一定什么时候就没，请添加下方网址的telegram频道以获得持续更新。\n以禁毒、法律教育及损害减少（harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/XDrugLab",
+                "end": 23,
+                "expanded_url": "https://t.me/XDrugLab",
+                "start": 0,
+                "url": "https://t.co/71vzzaWcgZ"
+              }
+            ]
+          }
+        },
+        "id": "3022697779",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2118342876568678739",
+        "name": "药物实验室",
+        "pinned_tweet_id": "1917542345039569145",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3022697779/1730924898",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1854259369203879954/nxgmCDHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21747,
+          "following_count": 15,
+          "like_count": 30,
+          "listed_count": 26,
+          "media_count": 68,
+          "tweet_count": 2052
+        },
+        "url": "https://t.co/71vzzaWcgZ",
+        "username": "RXdruglab",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2023-09-06T15:31:58.000Z",
+        "description": "林林婊翻全世界",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "laa.onl",
+                "end": 23,
+                "expanded_url": "https://www.laa.onl",
+                "start": 0,
+                "url": "https://t.co/ccXEa3StK7"
+              }
+            ]
+          }
+        },
+        "id": "1699445300950093824",
+        "is_identity_verified": false,
+        "location": "Macau",
+        "most_recent_tweet_id": "2118254495990006118",
+        "name": "林林林林林",
+        "pinned_tweet_id": "1937100433887216005",
+        "profile_banner_url": "",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1908615592078434304/ofFo_Pzi_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 5557,
+          "following_count": 58,
+          "like_count": 622,
+          "listed_count": 12,
+          "media_count": 34,
+          "tweet_count": 109
+        },
+        "url": "https://t.co/ccXEa3StK7",
+        "username": "linlin444444",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

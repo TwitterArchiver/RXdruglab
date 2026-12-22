@@ -1,0 +1,272 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "3022697779",
+    "conversation_id": "2130764594289529281",
+    "created_at": "2026-12-09T20:40:41.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-09T21:40:41.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130764594289529281"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 15,
+          "id": "1858475046794387456",
+          "start": 3,
+          "username": "songsnotes9"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130764594289529281",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 1
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130723262103789682",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @songsnotes9: Twenty-six hours ago, I learned immediately about the issue of peptides in Guangzhou, China. A company had arrested over a…"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 1215,
+        "media_key": "3_2130721240684060672",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HZHXrepaYAAIHxy.jpg",
+        "width": 1599
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3022697779",
+        "conversation_id": "2130764594289529281",
+        "created_at": "2026-12-09T20:40:41.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T21:40:41.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130764594289529281"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 15,
+              "id": "1858475046794387456",
+              "start": 3,
+              "username": "songsnotes9"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130764594289529281",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 1
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130723262103789682",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @songsnotes9: Twenty-six hours ago, I learned immediately about the issue of peptides in Guangzhou, China. A company had arrested over a…"
+      },
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2130721240684060672"
+          ]
+        },
+        "author_id": "1858475046794387456",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2130723262103789682",
+        "created_at": "2026-12-09T17:56:27.000Z",
+        "display_text_range": [
+          0,
+          277
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-09T18:56:27.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130723262103789682"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/SG1a1IUir4",
+              "end": 301,
+              "expanded_url": "https://x.com/songsnotes9/status/2130723262103789682/photo/1",
+              "media_key": "3_2130721240684060672",
+              "start": 278,
+              "url": "https://t.co/SG1a1IUir4"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130723262103789682",
+        "lang": "en",
+        "media_metadata": [
+          {
+            "media_key": "3_2130721240684060672"
+          }
+        ],
+        "note_tweet": {
+          "entities": {},
+          "text": "Twenty-six hours ago, I learned immediately about the issue of peptides in Guangzhou, China. A company had arrested over a dozen people, again related to the domestic production of H-series peptides. At that time, I was discussing some matters with a client, then I mentioned a headache and went to sleep. I needed to assess future trends and, more importantly, understand the Chinese police's orders and specific reasons. Don't believe unrealistic rumors or create panic; it's pointless. Real large wholesalers have long-term partners like myself.\n\nMeanwhile, we maintain a stable supply for our long-term clients and encourage individual buyers to purchase from local distributors. Therefore, my position aligns with my clients'. As I've always told many wholesalers, finding a reliable supplier with resources and connections is paramount to avoid business disruptions due to insufficient inventory.\n\nIn previous posts, I mentioned that inspections in Guangdong Province will become increasingly stringent. This is why I traveled to other provinces to investigate and why I've shifted the production of some sensitive products to Vietnam.\n\nThe investigation mainly focused on the warehouse side; the factory side was not problematic because factories don't keep a single bottle in the workshop after production; they immediately transfer it to the warehouse. In fact, the warehouse and the factory may not be owned by the same person, as many suppliers outsource production to factories."
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 3,
+          "impression_count": 757,
+          "like_count": 9,
+          "quote_count": 0,
+          "reply_count": 1,
+          "retweet_count": 1
+        },
+        "reply_settings": "everyone",
+        "text": "Twenty-six hours ago, I learned immediately about the issue of peptides in Guangzhou, China. A company had arrested over a dozen people, again related to the domestic production of H-series peptides. At that time, I was discussing some matters with a client, then I mentioned a https://t.co/SG1a1IUir4"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2015-02-16T15:27:54.000Z",
+        "description": "本不一定什么时候就没，请添加下方网址的telegram频道以获得持续更新。\n以禁毒、法律教育及损害减少（harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/XDrugLab",
+                "end": 23,
+                "expanded_url": "https://t.me/XDrugLab",
+                "start": 0,
+                "url": "https://t.co/71vzzaWcgZ"
+              }
+            ]
+          }
+        },
+        "id": "3022697779",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130764594289529281",
+        "name": "药物实验室",
+        "pinned_tweet_id": "1917542345039569145",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3022697779/1730924898",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1854259369203879954/nxgmCDHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22286,
+          "following_count": 15,
+          "like_count": 33,
+          "listed_count": 29,
+          "media_count": 72,
+          "tweet_count": 2104
+        },
+        "url": "https://t.co/71vzzaWcgZ",
+        "username": "RXdruglab",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2024-11-18T11:39:30.000Z",
+        "description": "Inside China’s peptide supply chain.\nPeople first. Product second.\n✉ song@songsnotes.com",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "songsnotes.com",
+                "end": 23,
+                "expanded_url": "http://songsnotes.com",
+                "start": 0,
+                "url": "https://t.co/r5pbNeFD9u"
+              }
+            ]
+          }
+        },
+        "id": "1858475046794387456",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130740447954059454",
+        "name": "Song's Notes",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/1858475046794387456/1782442407",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2070339458025803776/AL_atO83_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 534,
+          "following_count": 347,
+          "like_count": 165,
+          "listed_count": 4,
+          "media_count": 81,
+          "tweet_count": 308
+        },
+        "url": "https://t.co/r5pbNeFD9u",
+        "username": "songsnotes9",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}

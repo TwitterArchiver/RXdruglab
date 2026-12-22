@@ -1,0 +1,200 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {
+      "media_keys": [
+        "3_2122620252592726016"
+      ]
+    },
+    "author_id": "3022697779",
+    "context_annotations": [
+      {
+        "domain": {
+          "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+          "id": "46",
+          "name": "Business Taxonomy"
+        },
+        "entity": {
+          "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+          "id": "1557696940178935808",
+          "name": "Gaming Business"
+        }
+      }
+    ],
+    "conversation_id": "2122620580134531449",
+    "created_at": "2026-11-17T09:19:17.000Z",
+    "display_text_range": [
+      0,
+      73
+    ],
+    "edit_controls": {
+      "editable_until": "2026-11-17T10:19:17.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": true
+    },
+    "edit_history_tweet_ids": [
+      "2122620580134531449"
+    ],
+    "entities": {
+      "urls": [
+        {
+          "display_url": "pic.x.com/IpvQOzjh74",
+          "end": 97,
+          "expanded_url": "https://x.com/RXdruglab/status/2122620580134531449/photo/1",
+          "media_key": "3_2122620252592726016",
+          "start": 74,
+          "url": "https://t.co/IpvQOzjh74"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2122620580134531449",
+    "lang": "zh",
+    "media_metadata": [
+      {
+        "media_key": "3_2122620252592726016"
+      }
+    ],
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 0
+    },
+    "reply_settings": "everyone",
+    "text": "这就是向我购买付费问题的意义，如果没有付费，我就不记得了，最多就是发个软件名，如果付费了，我就会帮忙查一下，明确信息，然后告诉对方名称及下载地址。 https://t.co/IpvQOzjh74"
+  },
+  "includes": {
+    "media": [
+      {
+        "height": 224,
+        "media_key": "3_2122620252592726016",
+        "public_metrics": {},
+        "type": "photo",
+        "url": "https://pbs.twimg.com/media/HXUP36TW4AARzKd.png",
+        "width": 733
+      }
+    ],
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {
+          "media_keys": [
+            "3_2122620252592726016"
+          ]
+        },
+        "author_id": "3022697779",
+        "context_annotations": [
+          {
+            "domain": {
+              "description": "Categories within Brand Verticals that narrow down the scope of Brands",
+              "id": "46",
+              "name": "Business Taxonomy"
+            },
+            "entity": {
+              "description": "Brands, companies, advertisers and every non-person handle with the profit intent related to offline and online games such as gaming consoles, tabletop games, video game publishers",
+              "id": "1557696940178935808",
+              "name": "Gaming Business"
+            }
+          }
+        ],
+        "conversation_id": "2122620580134531449",
+        "created_at": "2026-11-17T09:19:17.000Z",
+        "display_text_range": [
+          0,
+          73
+        ],
+        "edit_controls": {
+          "editable_until": "2026-11-17T10:19:17.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2122620580134531449"
+        ],
+        "entities": {
+          "urls": [
+            {
+              "display_url": "pic.x.com/IpvQOzjh74",
+              "end": 97,
+              "expanded_url": "https://x.com/RXdruglab/status/2122620580134531449/photo/1",
+              "media_key": "3_2122620252592726016",
+              "start": 74,
+              "url": "https://t.co/IpvQOzjh74"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2122620580134531449",
+        "lang": "zh",
+        "media_metadata": [
+          {
+            "media_key": "3_2122620252592726016"
+          }
+        ],
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 0
+        },
+        "reply_settings": "everyone",
+        "text": "这就是向我购买付费问题的意义，如果没有付费，我就不记得了，最多就是发个软件名，如果付费了，我就会帮忙查一下，明确信息，然后告诉对方名称及下载地址。 https://t.co/IpvQOzjh74"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2015-02-16T15:27:54.000Z",
+        "description": "本不一定什么时候就没，请添加下方网址的telegram频道以获得持续更新。\n以禁毒、法律教育及损害减少（harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/XDrugLab",
+                "end": 23,
+                "expanded_url": "https://t.me/XDrugLab",
+                "start": 0,
+                "url": "https://t.co/71vzzaWcgZ"
+              }
+            ]
+          }
+        },
+        "id": "3022697779",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2122620580134531449",
+        "name": "药物实验室",
+        "pinned_tweet_id": "1917542345039569145",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3022697779/1730924898",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1854259369203879954/nxgmCDHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 21960,
+          "following_count": 15,
+          "like_count": 31,
+          "listed_count": 27,
+          "media_count": 69,
+          "tweet_count": 2064
+        },
+        "url": "https://t.co/71vzzaWcgZ",
+        "username": "RXdruglab",
+        "verified": false,
+        "verified_type": "none"
+      }
+    ]
+  }
+}

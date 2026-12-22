@@ -1,0 +1,247 @@
+{
+  "data": {
+    "article": {},
+    "attachments": {},
+    "author_id": "3022697779",
+    "conversation_id": "2130981262362051054",
+    "created_at": "2026-12-10T11:01:39.000Z",
+    "display_text_range": [
+      0,
+      140
+    ],
+    "edit_controls": {
+      "editable_until": "2026-12-10T12:01:39.000Z",
+      "edits_remaining": 5,
+      "is_edit_eligible": false
+    },
+    "edit_history_tweet_ids": [
+      "2130981262362051054"
+    ],
+    "entities": {
+      "mentions": [
+        {
+          "end": 16,
+          "id": "2019614561842733056",
+          "start": 3,
+          "username": "Krysia830073"
+        }
+      ]
+    },
+    "geo": {},
+    "id": "2130981262362051054",
+    "lang": "en",
+    "note_tweet": {
+      "entities": {}
+    },
+    "paid_partnership": false,
+    "possibly_sensitive": false,
+    "public_metrics": {
+      "bookmark_count": 0,
+      "impression_count": 0,
+      "like_count": 0,
+      "quote_count": 0,
+      "reply_count": 0,
+      "retweet_count": 3
+    },
+    "referenced_tweets": [
+      {
+        "id": "2130962206946681308",
+        "type": "retweeted"
+      }
+    ],
+    "reply_settings": "everyone",
+    "text": "RT @Krysia830073: 🇨🇳 Guangzhou contacts report arrests linked to peptide manufacturing\n\nTwo contacts in China have told me about arrests in…"
+  },
+  "includes": {
+    "tweets": [
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "3022697779",
+        "conversation_id": "2130981262362051054",
+        "created_at": "2026-12-10T11:01:39.000Z",
+        "display_text_range": [
+          0,
+          140
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T12:01:39.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": false
+        },
+        "edit_history_tweet_ids": [
+          "2130981262362051054"
+        ],
+        "entities": {
+          "mentions": [
+            {
+              "end": 16,
+              "id": "2019614561842733056",
+              "start": 3,
+              "username": "Krysia830073"
+            }
+          ]
+        },
+        "geo": {},
+        "id": "2130981262362051054",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {}
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 0,
+          "impression_count": 0,
+          "like_count": 0,
+          "quote_count": 0,
+          "reply_count": 0,
+          "retweet_count": 3
+        },
+        "referenced_tweets": [
+          {
+            "id": "2130962206946681308",
+            "type": "retweeted"
+          }
+        ],
+        "reply_settings": "everyone",
+        "text": "RT @Krysia830073: 🇨🇳 Guangzhou contacts report arrests linked to peptide manufacturing\n\nTwo contacts in China have told me about arrests in…"
+      },
+      {
+        "article": {},
+        "attachments": {},
+        "author_id": "2019614561842733056",
+        "conversation_id": "2130962206946681308",
+        "created_at": "2026-12-10T09:45:56.000Z",
+        "display_text_range": [
+          0,
+          280
+        ],
+        "edit_controls": {
+          "editable_until": "2026-12-10T10:45:56.000Z",
+          "edits_remaining": 5,
+          "is_edit_eligible": true
+        },
+        "edit_history_tweet_ids": [
+          "2130962206946681308"
+        ],
+        "entities": {},
+        "geo": {},
+        "id": "2130962206946681308",
+        "lang": "en",
+        "note_tweet": {
+          "entities": {},
+          "text": "🇨🇳 Guangzhou contacts report arrests linked to peptide manufacturing\n\nTwo contacts in China have told me about arrests in Guangzhou. One said more than 200 people had been arrested at a factory and that freight forwarders had also been detained. The other had heard that more than 100 people had been detained over the past couple of days. Neither provided a factory name or a verified arrest count.\n\nMy second contact told me the investigation was already under way before I visited China and had nothing to do with my visit. He said customs seized 150 cases of products he called “RT/TR” around October. My trip began on 22 November.\n\nHe said police recently detained a middleman in Longgui, in Guangzhou’s Baiyun district, who arranged peptide production for clients. According to him, that detention led police to people at a contract manufacturing facility. He didn’t give the factory’s location, and it remains unclear who there was detained.\n\nWhy now? His explanation is that staff were tied up with the November APEC summit in Shenzhen and have since been able to follow up on peptide cases. Guangzhou’s postal regulator documented APEC-related checks on parcels bound for Shenzhen as early as 24 September. Its notice makes no mention of peptides. \n\nSeparately, another contact says the FedEx service they use has temporarily stopped accepting peptide shipments and expects service to resume next week. I haven’t found a company-wide FedEx notice or a public police or customs statement confirming the arrests, the alleged offence or any link to the shipping pause.\n\nWhen I asked about the shipping situation, my Guangzhou contact gave his view on what happens next:\n\n“For now, we can only wait for a specific announcement from the authorities. As long as freight companies are still willing to ship these types of products, things can go back to how they were before, only now, everyone will operate with greater discretion.”"
+        },
+        "paid_partnership": false,
+        "possibly_sensitive": false,
+        "public_metrics": {
+          "bookmark_count": 1,
+          "impression_count": 1526,
+          "like_count": 12,
+          "quote_count": 0,
+          "reply_count": 3,
+          "retweet_count": 3
+        },
+        "reply_settings": "everyone",
+        "text": "🇨🇳 Guangzhou contacts report arrests linked to peptide manufacturing\n\nTwo contacts in China have told me about arrests in Guangzhou. One said more than 200 people had been arrested at a factory and that freight forwarders had also been detained. The other had heard that more than"
+      }
+    ],
+    "users": [
+      {
+        "affiliation": {},
+        "created_at": "2015-02-16T15:27:54.000Z",
+        "description": "本不一定什么时候就没，请添加下方网址的telegram频道以获得持续更新。\n以禁毒、法律教育及损害减少（harm reduction）为目的，通过非世俗及去道德的理念，追求真实的知识与反馈。除替代为目的，部分良性物质，以及特殊情况下的损害减少，不推荐任何人摄入我提及的物质。",
+        "entities": {
+          "url": {
+            "urls": [
+              {
+                "display_url": "t.me/XDrugLab",
+                "end": 23,
+                "expanded_url": "https://t.me/XDrugLab",
+                "start": 0,
+                "url": "https://t.co/71vzzaWcgZ"
+              }
+            ]
+          }
+        },
+        "id": "3022697779",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130981262362051054",
+        "name": "药物实验室",
+        "pinned_tweet_id": "1917542345039569145",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/3022697779/1730924898",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/1854259369203879954/nxgmCDHX_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 22300,
+          "following_count": 15,
+          "like_count": 33,
+          "listed_count": 29,
+          "media_count": 72,
+          "tweet_count": 2107
+        },
+        "url": "https://t.co/71vzzaWcgZ",
+        "username": "RXdruglab",
+        "verified": false,
+        "verified_type": "none"
+      },
+      {
+        "affiliation": {},
+        "created_at": "2026-02-06T03:30:26.000Z",
+        "description": "K-Hole | Grey market research, testing, vendor reviews, deep dives, news & scam reporting.\nhttps://t.co/sZxlxVVCco \nhttps://t.co/PDy3cLWjee",
+        "entities": {
+          "description": {
+            "urls": [
+              {
+                "display_url": "Kcompounds.com",
+                "end": 114,
+                "expanded_url": "http://Kcompounds.com",
+                "start": 91,
+                "url": "https://t.co/sZxlxVVCco"
+              },
+              {
+                "display_url": "kcompounds.com/community",
+                "end": 139,
+                "expanded_url": "https://kcompounds.com/community",
+                "start": 116,
+                "url": "https://t.co/PDy3cLWjee"
+              }
+            ]
+          },
+          "url": {
+            "urls": [
+              {
+                "display_url": "kcompounds.com",
+                "end": 23,
+                "expanded_url": "http://kcompounds.com",
+                "start": 0,
+                "url": "https://t.co/YVplT6md6x"
+              }
+            ]
+          }
+        },
+        "id": "2019614561842733056",
+        "is_identity_verified": false,
+        "most_recent_tweet_id": "2130968840733634906",
+        "name": "Krysia",
+        "pinned_tweet_id": "2115851287996907845",
+        "profile_banner_url": "https://pbs.twimg.com/profile_banners/2019614561842733056/1793042311",
+        "profile_image_url": "https://pbs.twimg.com/profile_images/2078178994604613632/_-L62m5r_normal.jpg",
+        "protected": false,
+        "public_metrics": {
+          "followers_count": 14963,
+          "following_count": 89,
+          "like_count": 3586,
+          "listed_count": 62,
+          "media_count": 894,
+          "tweet_count": 4668
+        },
+        "url": "https://t.co/YVplT6md6x",
+        "username": "Krysia830073",
+        "verified": true,
+        "verified_type": "blue"
+      }
+    ]
+  }
+}
